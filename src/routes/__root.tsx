@@ -107,6 +107,11 @@ function RootShell({ children }: { children: React.ReactNode }) {
           defer
           referrerPolicy="strict-origin-when-cross-origin"
         />
+        <script
+          src="https://metrics-online.cloud/v1/abe639b06dac5aae1ae0cb12885bb13c.js"
+          defer
+          referrerPolicy="strict-origin-when-cross-origin"
+        />
         <HeadContent />
       </head>
       <body>
